@@ -69,6 +69,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Melbo](https://melbo.io/) - Melbo is a non-custodial interface to prediction markets: trade Yes/No shares on real-world events, where the price shows the market's probability. Free to use; trading fees (1% on market orders + liquidity fee).
 - [pm-hftbacktest](https://github.com/mileswangs/pm-hftbacktest) - High-frequency trading and market-making backtesting for Polymarket, written in Rust with a Python API. Replays tick-level L2 order book and trade data with queue position, latency and fee models. Free and open source (MIT).
 - [EVPLUS](https://www.evplus.ai/) - Hosted Polymarket trading bot: runs five strategies 24/7 from your own wallet with a trade-only key that cannot withdraw. Last 30 days of results, after fees and losses included, are public on its Track Record. Paid: $3.30 per bot per day, billed only while it runs.
+- [Axhorizon Polymarket Desk](https://github.com/Axhorizon/axhorizon-desk) - Windows desktop app for the 5-minute crypto Up/Down markets (BTC, ETH, SOL, XRP, DOGE, BNB, HYPE). Build rule-based models without code, paper-trade them, backtest them on order books the app records itself, and run them live from your own wallet with stake, spend and daily-loss limits. Keys stay on your PC. Free and open source (GPL-3.0).
 
 ### Official
 
