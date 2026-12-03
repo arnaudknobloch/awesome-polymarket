@@ -132,6 +132,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 
 - [PolyEase](https://polyease.app) - Independent third-party Polymarket client for market discovery, followed markets, portfolio and position tracking, and notifications.
 
+- [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Web research is free, with optional paid Telegram wallet alerts.
+
 ## Alerts
 
 - [PolyAlertHub](https://polyalerthub.com/) - Alerts on profitable traders, whales, and market trends, delivered by email or Telegram.
