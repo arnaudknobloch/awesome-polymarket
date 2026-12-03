@@ -60,6 +60,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Can I Bet In?](https://canibetin.com) - Free US state-by-state legality map for Polymarket, Kalshi and PredictIt, plus a live Kalshi vs Polymarket vs PredictIt price-gap tracker and a public JSON feed refreshed about every 60 seconds. No signup.
 - [Kalshi vs Polymarket US Fee Calculator](https://evdesk.ai/tools/kalshi-vs-polymarket-fee-calculator) - Works out the taker fee on the same order at Kalshi and at Polymarket US from a price, a size and your 30 day volume tier, using the Polymarket US tiers in force since Nov 6, 2026 (0.095 down to 0.0695), and shows the gap for each tier. Free, no signup, runs in the browser.
 - [PairWatch](https://pairwatchalerts.com) - Hand-verified Polymarket x Kalshi same-question pairs with line-by-line settlement-rule diffs; free Telegram alerts only when the net spread is 0.5%+ after both venues' taker fees at 500 shares walked on real order books. Read-only, no trading. Free.
+- [Dissonance.fi](https://dissonance.fi/) - Matches the same event across Polymarket, Kalshi, Limitless, ProphetX and Novig and flags price gaps after taker fees and order-book depth. Free real-time Telegram alerts; paid Pro feed with API and WebSocket ($19 per 30 days or a weekly plan, crypto prepaid).
 
 ## Trading Bots & Automation
 
