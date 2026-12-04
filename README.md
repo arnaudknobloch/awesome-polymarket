@@ -72,6 +72,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [pm-hftbacktest](https://github.com/mileswangs/pm-hftbacktest) - High-frequency trading and market-making backtesting for Polymarket, written in Rust with a Python API. Replays tick-level L2 order book and trade data with queue position, latency and fee models. Free and open source (MIT).
 - [EVPLUS](https://www.evplus.ai/) - Hosted Polymarket trading bot: runs five strategies 24/7 from your own wallet with a trade-only key that cannot withdraw. Last 30 days of results, after fees and losses included, are public on its Track Record. Paid: $3.30 per bot per day, billed only while it runs.
 - [Axhorizon Polymarket Desk](https://github.com/Axhorizon/axhorizon-desk) - Windows desktop app for the 5-minute crypto Up/Down markets (BTC, ETH, SOL, XRP, DOGE, BNB, HYPE). Build rule-based models without code, paper-trade them, backtest them on order books the app records itself, and run them live from your own wallet with stake, spend and daily-loss limits. Keys stay on your PC. Free and open source (GPL-3.0).
+- [Fera Terra](https://feraterra.app/) - Local C++23 L3 FIFO order-book simulator and `py-clob-client` paper-trading proxy (`pip install feraterra`) that tracks `$0.001`-tick resting queue priority, CTF collateral splits, and cancel-window latency, outputting FIFO vs. naive PnL and post-fill markout curves. Free local hobby tier; paid plans from $49/mo.
 
 ### Official
 
