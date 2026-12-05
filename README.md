@@ -113,6 +113,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-honest-tools](https://github.com/yntymacho/polymarket-honest-tools) - Copy-trade validator that tests whether a wallet's edge survives realistic fills, fees, and out-of-sample data before you copy it.
 - [polymarket-pnl](https://github.com/LuciferForge/polymarket-pnl) - Command-line P&L breakdown for any wallet, no API keys required.
 - [PMWallets](https://pmwallets.com/) - Polymarket trader leaderboard computed from its own Polygon ledger, with wallets that trade as one scored as one trader, a 95% confidence interval on each win rate, and profit shown without the trader's best market. Free to browse; the WebSocket/webhook feed of followed traders' fills is paid ($0.01 per wallet per hour) and drives an MIT-licensed copy-trading bot.
+- [PolyLens](https://polylens-zeta.vercel.app/tax-export) - Read-only Polymarket wallet FIFO P&L audit, IRS Form 8949 / Schedule D tax ledger, and pre-Dec 31 tax-loss harvest scanner (including unredeemed $0 redeemable positions). Free wallet preview, shareable trader card, and stdio MCP server (`npx -y polylens-mcp`); optional 15 USDC (single wallet) or 29 USDC (2-5 wallet bundle) on Base/Polygon for full CSV/PDF/Koinly/TurboTax exports, or 0.05 USDC per x402 JSON API call.
 
 ## General Analytics
 
