@@ -131,6 +131,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Kalshi BTC 15-minute TradingView indicators](https://gitlab.com/cotes-ai-public/companion-indicators) - Free, open-source Pine Script indicators for Kalshi's BTC 15-minute markets (KXBTC15M): window shading, each window's approximated strike with a countdown and result colors, and BTC's distance from the strike.
 
 - [PolyEase](https://polyease.app) - Independent third-party Polymarket client for market discovery, followed markets, portfolio and position tracking, and notifications.
+- [PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check) - Zero-dependency Python 3.10+ CLI (read-only public GET, no wallet or private keys) that audits Polymarket LP reward pools against live CLOB orderbooks for the `<$1/day` 00:00 UTC forfeiture cliff, `rewardsMinSize` (`scoring=false`) hikes, and 72h volatility, with local baseline diffing. Free and open source (MIT).
 
 ## Alerts
 
