@@ -108,6 +108,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Tips (x.tips / sg.tips)](https://x.tips/) - Live feed of new orders from Polymarket and Kalshi traders who are profitable on settled results, with each trader's profit, win rate, ROI and order history, plus match probability charts for sports and esports. Free to browse; some features need a paid membership.
 - [Bellwether Whale Tracker](https://bellwether.market/tools/polymarket-whale-tracker/) - Latest 100 Polymarket taker trades of $25,000 or more, with market, side, price, size and a link to the trader's profile. Free, no signup, refreshed every 15 minutes.
 - [SharpWake](https://sharpwake.com/) - Tracks Polymarket buys of $1K+ and publishes what copying each signal type returned when bought 0, 1, 3 and 10 minutes later at the real ask, fees included, losses counted. Free site and Telegram channel; real-time Telegram alerts are paid.
+- [PrognosX](https://prognosx.com/en) - Sports data terminal for Polymarket: large pre-match bets and match cards. Free tier with a 30-minute delay; Pro is $9 a month.
 
 ## Trader Scoring & Wallet Analysis
 
