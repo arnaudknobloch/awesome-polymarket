@@ -115,6 +115,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-pnl](https://github.com/LuciferForge/polymarket-pnl) - Command-line P&L breakdown for any wallet, no API keys required.
 - [PMWallets](https://pmwallets.com/) - Polymarket trader leaderboard computed from its own Polygon ledger, with wallets that trade as one scored as one trader, a 95% confidence interval on each win rate, and profit shown without the trader's best market. Free to browse; the WebSocket/webhook feed of followed traders' fills is paid ($0.01 per wallet per hour) and drives an MIT-licensed copy-trading bot.
 
+- [DeFi Raptor](https://defiraptor.app/en/polymarket) - Logs every $1,000+ Polymarket order every 3 minutes and scores ~32,000 wallets on their full settled history by win rate minus average entry price, separating calibrated smart money (+5 pts edge at <=85¢ entry) from 96¢ bond clippers. Shows market-level money quality, whale cost-basis maps, and timestamped 3+ wallet consensus signals (1h delay), with its [out-of-sample backtest](https://defiraptor.app/en/polymarket/method) published. Free to browse in English and Spanish, no signup.
+
 ## General Analytics
 
 - [Polyguana](https://polyguana.com/) - Analytics dashboard with trader leaderboards, whale tracking, portfolio performance, and real-time market data.
@@ -199,6 +201,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-agent](https://github.com/Mattbusel/polymarket-agent) - One Rust binary that is a CLI and a stdio MCP server: market search, order books, prices, geoblock check, and locally signed CLOB v2 limit and market orders, cancels, positions and trades, all as JSON. Free and MIT; orders carry a builder code that adds Polymarket's builder fee on taker fills unless changed.
 - [Miramarket](https://github.com/miramarket/mcp-server) - Hosted MCP server that turns a trading idea in plain English into a strategy an agent can validate, simulate and run on Hyperliquid perps, tokenized stocks on Base and Polymarket, with live runs capped by a budget the owner sets. Free to connect; a small fee applies to trades placed through it.
 - [Vike Data](https://vike.io/data/polymarket) - Remote MCP server (`https://data.vike.io/mcp`), CLI and 52 agent skills for Polymarket markets, traders and the full L2 order-book archive, plus Hyperliquid and labelled-wallet data. Free without an account (50 requests a day).
+
+- [DeFi Raptor Smart Money MCP](https://github.com/B44lR4/polymarket-smart-money-mcp) - Hosted MCP server (`https://mcp.apify.com/?actors=raptordata/polymarket-whale-tracker`), Python quickstart, and n8n workflow exposing $1,000+ whale trades, calibrated wallet dossiers, `freshWhale` alerts, and equal-weight consensus (`smartYesCount` / `smartNoCount`). Paid via [Apify](https://apify.com/raptordata/polymarket-whale-tracker) ($2 per 1,000 results, covered by Apify's free $5/month tier).
 
 ## Browser Extensions
 
