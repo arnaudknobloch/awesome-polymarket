@@ -65,6 +65,8 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/) - Client-side Polymarket Gamma API bid/ask spread scanner over the top 50 active markets by volume, alongside Hyperliquid vs Binance perpetual funding-rate arbitrage. Free web terminal; optional $19 USDC Pro Bot Kit (Telegram/Discord alerts, manual delivery).
 - [Prow](https://prowdex.com/predictions) - Non-custodial app that lists Polymarket, predict.fun and Hyperliquid prediction markets in one feed, shows each venue's price for the same event, and places bets from your own account on each venue. 0% Prow fee until Dec 31, 2026, then 1% (none on predict.fun).
 
+- [CrossArb](https://arb.monis.dpdns.org) - Matches open Polymarket and Kalshi (plus Limitless Base) markets with strict entity/date/bucket checks and computes YES+NO lock cost, Kalshi taker fee (`ceil(0.07*P*(1-P))`), net edge, and `>=2%` mid-price divergences. Free top-10 feed and keyless Streamable HTTP MCP server (`https://arb.monis.dpdns.org/mcp`); optional Base/Solana USDC Pro passes (`$7`/7d, `$19`/30d) for 100 pairs, CSV, and Discord/Telegram alerts. MIT open source (`github.com/adityawirawan002/crossarb`).
+
 ## Trading Bots & Automation
 
 ### Strategy & Execution
@@ -108,6 +110,8 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Tips (x.tips / sg.tips)](https://x.tips/) - Live feed of new orders from Polymarket and Kalshi traders who are profitable on settled results, with each trader's profit, win rate, ROI and order history, plus match probability charts for sports and esports. Free to browse; some features need a paid membership.
 - [Bellwether Whale Tracker](https://bellwether.market/tools/polymarket-whale-tracker/) - Latest 100 Polymarket taker trades of $25,000 or more, with market, side, price, size and a link to the trader's profile. Free, no signup, refreshed every 15 minutes.
 - [SharpWake](https://sharpwake.com/) - Tracks Polymarket buys of $1K+ and publishes what copying each signal type returned when bought 0, 1, 3 and 10 minutes later at the real ask, fees included, losses counted. Free site and Telegram channel; real-time Telegram alerts are paid.
+
+- [Sharp](https://sharp.monis.dpdns.org) - Live Polymarket `/v2/trades` scanner flagging `$2,500+` whale prints, multi-wallet convergence clusters, liquidity shocks, and near-expiry sweeps scored 0-100. Free 8-signal masked feed and keyless Streamable HTTP MCP server (`https://sharp.monis.dpdns.org/mcp`); optional Base/Solana USDC Pro passes (`$5`/7d, `$15`/30d) for 50 unmasked signals, CSV export, and Discord/Telegram push alerts. MIT open source (`github.com/adityawirawan002/sharp-radar`).
 
 ## Trader Scoring & Wallet Analysis
 
@@ -222,6 +226,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolySmart](https://chromewebstore.google.com/detail/polysmart-%E2%80%94-smart-money-a/jkbeggmpenineniihnhhabjgamcigoho) - Smart money analyzer with whale tracking, entry price detection, and holder win-rate scoring on every market page.
 - [PolyChart](https://chromewebstore.google.com/detail/polychart-candlestick-cha/gdfcfkbghfcpbepdeehfnofadgmjbmio) - Candlestick charts with technical analysis overlays.
 - [PolySniper](https://chromewebstore.google.com/detail/polysniper-polymarket-arb/mljgjdaaopkcipmkdeafdopnopbaompo) - Real-time negRisk arbitrage scanner with CLOB-verified signals, spread calculation, and order book depth.
+
+- [Sharp Polymarket Overlay](https://github.com/adityawirawan002/sharp-polymarket-overlay) - Open-source Manifest V3 extension (Firefox/Chrome) that overlays live Sharp whale and cluster scores directly on `polymarket.com` market pages; free keyless feed with optional Pro key field.
 
 ## Directories
 
