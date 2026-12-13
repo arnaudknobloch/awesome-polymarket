@@ -147,7 +147,6 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Web research is free, with optional paid Telegram wallet alerts.
 - [PolyTRXR](https://polytrxr.com/) - Read-only analytics for Polymarket US: reviews your own trade history, researches BTC, ETH, SOL and XRP markets, and backtests price patterns on later holdout data. Never places orders. Paid ($10 first month, then $20/month), with a free fictional demo.
 
-
 ## Alerts
 
 - [PolyAlertHub](https://polyalerthub.com/) - Alerts on profitable traders, whales, and market trends, delivered by email or Telegram.
