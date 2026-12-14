@@ -144,7 +144,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check) - Zero-dependency Python 3.10+ CLI (read-only public GET, no wallet or private keys) that audits Polymarket LP reward pools against live CLOB orderbooks for the `<$1/day` 00:00 UTC forfeiture cliff, `rewardsMinSize` (`scoring=false`) hikes, and 72h volatility, with local baseline diffing. Free and open source (MIT).
 - [Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool) - Web dashboard tracking live Polymarket event odds with a quarter-Kelly edge calculator and multi-leg parlay builder. Free to browse odds and calculate edge, with optional one-time pro passes.
 
-- [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Web research is free, with optional paid Telegram wallet alerts.
+- [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Up/Down results across seven crypto assets, inspect public wallet trades and replay alert filters on past purchases. Web research is free, with optional paid Telegram alerts and custom radars.
 
 ## Alerts
 
