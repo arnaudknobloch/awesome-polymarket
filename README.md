@@ -145,6 +145,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Pulse Arena](https://zerobox.fastmesh.dev/app/pulse-arena-pool) - Web dashboard tracking live Polymarket event odds with a quarter-Kelly edge calculator and multi-leg parlay builder. Free to browse odds and calculate edge, with optional one-time pro passes.
 
 - [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Polymarket crypto Up/Down outcomes by time slot and inspect public wallet trades. Web research is free, with optional paid Telegram wallet alerts.
+- [PerpMeter Polymarket](https://perpmeter.com/polymarket/) - Tracks how profitable Polymarket wallets are positioned on live Bitcoin markets and turns it into an up/down/neutral meter, with free keyless JSON. Free, no sign-up.
 
 ## Alerts
 
