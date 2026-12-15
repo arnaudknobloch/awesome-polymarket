@@ -53,6 +53,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 
 ## Arbitrage & Cross-Platform
 
+- [Polymarket-Kalshi L2 Arbitrage & CLOB Slippage Bot](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template) - Zero-dependency Python and Node.js bot template for fee-adjusted Polymarket vs. Kalshi binary contract arbitrage, $500/$2,500 CLOB L2 VWAP slippage checks, Telegram/Discord alerts, and MCP agent integration.
 - [PredRadar](https://predradar.com/) - Cross-platform aggregator for Polymarket, Kalshi, and Betfair with live prices, an arbitrage scanner, a JSON API, and an MCP server.
 - [OddsShift](https://oddsshift.com/) - Comparison across Polymarket and Kalshi with AI analysis of price divergences, arbitrage detection, and smart money tracking.
 - [PredMart](https://predmart.com) - Non-custodial margin account: trade with up to 5x leverage, or borrow USDC against prediction-market shares you already hold. Built on Polygon.
