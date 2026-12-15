@@ -125,7 +125,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [DeFi Raptor](https://defiraptor.app/en/polymarket) - Logs every $1,000+ Polymarket order every 3 minutes and scores ~32,000 wallets on their full settled history by win rate minus average entry price, separating calibrated smart money (+5 pts edge at <=85¢ entry) from 96¢ bond clippers. Shows market-level money quality, whale cost-basis maps, and timestamped 3+ wallet consensus signals (1h delay), with its [out-of-sample backtest](https://defiraptor.app/en/polymarket/method) published. Free to browse in English and Spanish, no signup.
 
 ## General Analytics
-
+- [ProbScout](https://probscout.com/) - AI prediction market analyzer for Polymarket and Kalshi. Compares independent GPT and Claude probability estimates, analyzes resolution rules, news and evidence, tracks trader activity and AI forecast performance. Free market browsing and paid AI research.
 - [Polyguana](https://polyguana.com/) - Analytics dashboard with trader leaderboards, whale tracking, portfolio performance, and real-time market data.
 - [protodex.io](https://protodex.io) - Free screener and data API indexing 19,300+ markets.
 - [TrueOdds](https://trueodds.win/) - AI fair-value engine, live signal feeds, whale and insider radar, and a trader screener over thousands of wallets.
