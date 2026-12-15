@@ -220,6 +220,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Tereno](https://www.tereno.xyz/docs/mcp) - Hosted MCP server (`https://www.tereno.xyz/api/mcp`) and HTTP API (`prediction.evidence`, `entity.evidence`) that audits Polymarket resolution text for UMA oracle dispute risk and emergency 50-50 clauses, returning structured market snapshots and cited evidence. 1 free MCP evaluation per day; paid calls settle via x402 USDC on Polygon, Base, or Arbitrum (`$0.01`-`$0.06` per call).
 
 - [DeFi Raptor Smart Money MCP](https://github.com/B44lR4/polymarket-smart-money-mcp) - Hosted MCP server (`https://mcp.apify.com/?actors=raptordata/polymarket-whale-tracker`), Python quickstart, and n8n workflow exposing $1,000+ whale trades, calibrated wallet dossiers, `freshWhale` alerts, and equal-weight consensus (`smartYesCount` / `smartNoCount`). Paid via [Apify](https://apify.com/raptordata/polymarket-whale-tracker) ($2 per 1,000 results, covered by Apify's free $5/month tier).
+- [CLOB Radar](https://clobradar.com/) - Tracks Polymarket liquidity-reward pools, 5-level orderbook toxicity metrics, NegRisk dispersion, and non-custodial 0 bps CLOB V2 order signing via REST and Streamable HTTP MCP. Free public explorer, SDK docs, and 0 bps builder signer; pay-per-call x402/MPP endpoints ($0.001-$0.25 USDC) and prepaid passes.
 
 ## Browser Extensions
 
