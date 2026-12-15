@@ -64,6 +64,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Dissonance.fi](https://dissonance.fi/) - Matches the same event across Polymarket, Kalshi, Limitless, ProphetX and Novig and flags price gaps after taker fees and order-book depth. Free real-time Telegram alerts; paid Pro feed with API and WebSocket ($19 per 30 days or a weekly plan, crypto prepaid).
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/) - Client-side Polymarket Gamma API bid/ask spread scanner over the top 50 active markets by volume, alongside Hyperliquid vs Binance perpetual funding-rate arbitrage. Free web terminal; optional $19 USDC Pro Bot Kit (Telegram/Discord alerts, manual delivery).
 - [Prow](https://prowdex.com/predictions) - Non-custodial app that lists Polymarket, predict.fun and Hyperliquid prediction markets in one feed, shows each venue's price for the same event, and places bets from your own account on each venue. 0% Prow fee until Dec 31, 2026, then 1% (none on predict.fun).
+- [Slay Money](https://www.slay.money/) - Trade Polymarket and Hyperliquid HIP-4 markets in one app; when an event is listed on both, Slay compares the two order books before routing your order. Free to use with a 0.15% trading fee (Polymarket adds its own fee on most markets), plus a REST API and remote MCP server with $1,000 of practice money for agents.
 
 ## Trading Bots & Automation
 
