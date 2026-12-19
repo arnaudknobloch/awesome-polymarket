@@ -209,6 +209,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Veriql Forecast](https://forecast.veriql.app/) - 8-hour and 24-hour price ranges for BTC, ETH, SOL, XRP and NEAR, with the chance each price level (±1%, ±2% and up) is touched before the window ends or ends beyond it, for setting a model's odds against "above $X" and "reach $X" crypto markets. Forecasts are hash-chained and RFC 3161 time-stamped about three times a day, then scored; a [public mirror](https://github.com/josephtossi/veriql-forecast-record) copies the chain. Free JSON API; the record started Nov 2026.
 - [Kalshi Eye](https://kalshieye.com/) - Polymarket order book changes, trades and on-chain fills since October 15, 2026, as daily Parquet files, a REST API and an MCP server, alongside Kalshi and Limitless. Paid, with free sample files.
 - [Libertatem UMA dispute data](https://github.com/criestefani/libertatem-security/tree/main/notes/2026-12-polymarket-disputes-moved-oracles) - Every UMA dispute on Polygon from Dec 2025 to Dec 2026 (4,728 on Polymarket questions), paired with the final answer, plus a script to re-collect it. Free, CC BY 4.0.
+- [ROWNDTECH](https://rowndtech.com/) - Live temperature for 81 airports, updated every minute, with the day's high and low, via REST API and a dashboard. Paid, with a 3-day free trial.
 
 ## AI Agents & MCP Servers
 
