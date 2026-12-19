@@ -66,6 +66,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Prow](https://prowdex.com/predictions) - Non-custodial app that lists Polymarket, predict.fun and Hyperliquid prediction markets in one feed, shows each venue's price for the same event, and places bets from your own account on each venue. 0% Prow fee until Dec 31, 2026, then 1% (none on predict.fun).
 - [Slay Money](https://www.slay.money/) - Trade Polymarket and Hyperliquid HIP-4 markets in one app, routed to the better order book when an event is listed on both. Free, with a 0.15% trading fee, plus a REST API and MCP server.
 
+- [QuantEdge Polymarket Arbitrage Terminal](https://stylefuse.top/quant-arb/) - Live institutional reference pricing against Polymarket CLOB orderbooks: CME 30-Day Fed Funds Futures (ZQ) vs FOMC, Deribit BTC/ETH options volatility surface vs crypto touch markets, and 122-member METAR-calibrated weather ensembles. Free web terminal and [open-source CLI](https://github.com/Tomsabay/polymarket-quant-x402); optional pay-per-call x402 Base USDC API/MCP ($0.01-$0.015/call).
 ## Trading Bots & Automation
 
 ### Strategy & Execution
