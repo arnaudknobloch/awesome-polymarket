@@ -151,6 +151,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyEdgeFinder](https://polyedgefinder.co/en) - Compare historical Up/Down results across seven crypto assets, inspect public wallet trades and replay alert filters on past purchases. Web research is free, with optional paid Telegram alerts and custom radars.
 - [PolyTRXR](https://polytrxr.com/) - Read-only analytics for Polymarket US: reviews your own trade history, researches BTC, ETH, SOL and XRP markets, and backtests price patterns on later holdout data. Never places orders. Paid ($10 first month, then $20/month), with a free fictional demo.
 - [PolyOdds AI](https://www.polyoddsai.com/) - AI research estimates for Polymarket markets with public grading. Free tier, paid from $9/mo.
+- [PredictScope](https://predictscope.app/) - AI briefs compare evidence against each market’s resolution rules. The public dashboard shows large Polymarket trades and wallet holdings. Free to browse. Event alerts require sign-in.
 
 ## Alerts
 
