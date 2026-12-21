@@ -163,6 +163,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyAlertHub](https://polyalerthub.com/) - Alerts on profitable traders, whales, and market trends, delivered by email or Telegram.
 - [ProbPing](https://probping.com/) - Polymarket and Kalshi price and probability-move alerts via Telegram, Discord, and email, with a live $5k+ Polymarket whale tape and fee calculator. Free tier and paid plans.
 - [SignalRadar](https://github.com/vahnxu/signalradar) - Zero-dependency Python CLI that monitors markets for probability changes and pushes threshold alerts by webhook, Telegram, or file.
+- [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev) - Polygon on-chain monitor for Polymarket UMA `ManagedOptimisticOracleV2` (`0x2C03...58B1`) proposals, disputes, and settlements plus $5k+ ExchangeV3 whale fills, with UTF-8 rule decoding and AI summaries. Free 15-minute delayed web dashboard, public RSS feed, and [MIT n8n/client templates](https://github.com/jimmyhype/polyoracle-watch-alerts); real-time 0-delay feed and self-service Discord/Slack/Telegram/n8n/HTTPS webhooks are $19 USDC/mo or $59 USDC lifetime (no signup).
 
 ## API Libraries & SDKs
 
