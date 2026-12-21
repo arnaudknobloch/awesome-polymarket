@@ -110,7 +110,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Bellwether Whale Tracker](https://bellwether.market/tools/polymarket-whale-tracker/) - Latest 100 Polymarket taker trades of $25,000 or more, with market, side, price, size and a link to the trader's profile. Free, no signup, refreshed every 15 minutes.
 - [SharpWake](https://sharpwake.com/) - Tracks Polymarket buys of $1K+ and publishes what copying each signal type returned when bought 0, 1, 3 and 10 minutes later at the real ask, fees included, losses counted. Free site and Telegram channel; real-time Telegram alerts are paid.
 - [PrognosX](https://prognosx.com/en) - Sports data terminal for Polymarket: large pre-match bets and match cards. Free tier with a 30-minute delay; Pro is $9 a month.
-- [Pariflow Whale Alert](https://pariflow.com/whale-alert) — Free, no-signup real-time Polymarket & Kalshi whale trade tape plus 12 odds/EV/Kelly calculators at [pariflow.com/tools](https://pariflow.com/tools).
+- [Pariflow Whale Alert](https://pariflow.com/whale-alert) - Live tape of large Polymarket and Kalshi trades, filterable by venue, topic, size and result. Free, no signup.
 
 ## Trader Scoring & Wallet Analysis
 
@@ -229,7 +229,6 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - Open-source AI agent skill and web app that cross-checks Polymarket and Kalshi probabilities against 22 free financial data feeds and outputs dated signal cards. Free, MIT.
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp) - Hosted MCP server and REST API with no key or sign-up: top traders by category, trader profiles, whale trades, PnL leaderboard and arbitrage spreads. Free, read-only.
 - [CLOB Radar](https://clobradar.com/) - Polymarket liquidity-reward pools, order book toxicity metrics and fee-free CLOB order signing, via REST and an MCP server. Free explorer, paid per-call endpoints.
-- [Pariflow Agent MCP](https://github.com/Aduersarius/pariflow-agent-starter) — Open-source 19-tool MCP server and CLI (`@pariflow-market/mcp`) for Polymarket-backed prediction markets, live sports/esports, and 211 perpetuals with a free $10,000 resettable DEMO sandbox.
 
 ## Browser Extensions
 
