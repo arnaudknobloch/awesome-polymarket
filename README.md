@@ -130,6 +130,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [DeFi Raptor](https://defiraptor.app/en/polymarket) - Logs every $1,000+ Polymarket order every 3 minutes and scores ~32,000 wallets on their full settled history by win rate minus average entry price, separating calibrated smart money (+5 pts edge at <=85¢ entry) from 96¢ bond clippers. Shows market-level money quality, whale cost-basis maps, and timestamped 3+ wallet consensus signals (1h delay), with its [out-of-sample backtest](https://defiraptor.app/en/polymarket/method) published. Free to browse in English and Spanish, no signup.
 - [X-Ray Onchain](https://xrayonchain.com/) - Rebuilds a wallet's Polymarket record and outputs PnL, drawdown, a bot-or-human check and a 0 to 100 estimate of skill versus luck, with the score's backtest published. Free, with a leaderboard ranked by the score and a read-only API and MCP server.
 
+- [Polyrank](https://polyrank.app/) - Scores every Polymarket wallet on forecasting skill (calibration, edge over the price paid, risk-adjusted return) instead of profit. Free wallet lookup and whale tracker; paid plans from $45/month add the AI Lab (simulated backtests), an API and an MCP server.
+
 ## General Analytics
 - [ProbScout](https://probscout.com/) - Compares independent GPT and Claude probability estimates for Polymarket and Kalshi markets, with resolution-rule and news analysis. Free market browsing, paid AI research.
 - [Polyguana](https://polyguana.com/) - Analytics dashboard with trader leaderboards, whale tracking, portfolio performance, and real-time market data.
