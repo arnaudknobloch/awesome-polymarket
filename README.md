@@ -174,6 +174,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-api-python](https://pypi.org/project/polymarket-api-python/) - Typed client to read Gamma markets, snapshot and stream the order book, and place orders with idempotent client order ids.
 - [pmfees](https://pypi.org/project/pmfees/) - Exact trading fees and break-even for polymarket.com, Polymarket US and Kalshi, as a Python library and CLI. Free, MIT licensed.
 - [polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and library for binary EV, fractional Kelly sizing, multi-outcome Dutch-book arbitrage allocation, and Gamma API near-certainty yield scanning. Free, MIT licensed.
+- [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - Zero-dependency JavaScript and Python library with Polymarket Kelly bet sizing and Yes/No arbitrage checks (pair cost, locked profit, fair probabilities), plus perp liquidation, funding-rate APR and position-sizing formulas. MIT licensed; the same formulas run as free browser calculators at https://tools.stark-bot.com.
 
 ### JavaScript / TypeScript
 
