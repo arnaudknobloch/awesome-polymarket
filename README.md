@@ -236,6 +236,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - Open-source AI agent skill and web app that cross-checks Polymarket and Kalshi probabilities against 22 free financial data feeds and outputs dated signal cards. Free, MIT.
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp) - Hosted MCP server and REST API with no key or sign-up: top traders by category, trader profiles, whale trades, PnL leaderboard and arbitrage spreads. Free, read-only.
 - [CLOB Radar](https://clobradar.com/) - Polymarket liquidity-reward pools, order book toxicity metrics and fee-free CLOB order signing, via REST and an MCP server. Free explorer, paid per-call endpoints.
+- [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp) - Read-only stdio MCP server and CLI for Polymarket CLOB V2: market search, L2 order book inspection, taker fee and breakeven-edge calculation, and a linter for CLOB V1 patterns that break on V2. No API keys or wallet needed. Free, MIT.
 
 ## Browser Extensions
 
