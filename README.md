@@ -163,6 +163,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [PolyAlertHub](https://polyalerthub.com/) - Alerts on profitable traders, whales, and market trends, delivered by email or Telegram.
 - [ProbPing](https://probping.com/) - Polymarket and Kalshi price and probability-move alerts via Telegram, Discord, and email, with a live $5k+ Polymarket whale tape and fee calculator. Free tier and paid plans.
 - [SignalRadar](https://github.com/vahnxu/signalradar) - Zero-dependency Python CLI that monitors markets for probability changes and pushes threshold alerts by webhook, Telegram, or file.
+- [EdgeForager](https://github.com/weijianzhg/edgeforager) - Checks Polymarket and Kalshi every ten minutes and shows price moves over 15% when at least $100 is available at each side’s best ask. Free, open source and runs on Linux, macOS and Windows.
 
 ## API Libraries & SDKs
 
