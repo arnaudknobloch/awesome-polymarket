@@ -257,6 +257,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Prediction Market FAQ](https://astralcodexten.substack.com/p/prediction-market-faq) - Scott Alexander's overview of how prediction markets work and what they are good for.
 - [The Passage of Polymarket](https://astralcodexten.substack.com/p/the-passage-of-polymarket) - On Polymarket's rise.
 - [Market Mechanics](https://manifoldmarkets.substack.com/p/above-the-fold-market-mechanics) - How prediction market mechanics actually function.
+- [PolyProp Bitcoin market study](https://polyprop.app/prediction-markets/polymarket-bitcoin-overlap) - Compares how often overlapping 5-minute, 15-minute and hourly Polymarket Bitcoin contracts settled in the same direction in June 2026.
 
 ## Community
 
