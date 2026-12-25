@@ -237,6 +237,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp) - Hosted MCP server and REST API with no key or sign-up: top traders by category, trader profiles, whale trades, PnL leaderboard and arbitrage spreads. Free, read-only.
 - [CLOB Radar](https://clobradar.com/) - Polymarket liquidity-reward pools, order book toxicity metrics and fee-free CLOB order signing, via REST and an MCP server. Free explorer, paid per-call endpoints.
 
+- [ChainLens DeFi & Polymarket Alpha MCP](https://github.com/FOBRYN/chainlens-defi-mcp) - Remote Streamable HTTP MCP server (Official MCP Registry: `io.github.FOBRYN/chainlens-defi-mcp`) with live Polymarket previews, DexScreener liquidity, EVM gas, Solana rug-checks, and x402 API discovery (`https://chainlens-web.dlagdhi.workers.dev/mcp/defi`).
+
 ## Browser Extensions
 
 - [PolySmart](https://chromewebstore.google.com/detail/polysmart-%E2%80%94-smart-money-a/jkbeggmpenineniihnhhabjgamcigoho) - Smart money analyzer with whale tracking, entry price detection, and holder win-rate scoring on every market page.
