@@ -68,6 +68,8 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 
 ## Trading Bots & Automation
 
+- [ChainLens DeFi & Polymarket Alpha MCP](https://github.com/FOBRYN/chainlens-defi-mcp) - Remote Streamable HTTP MCP server (Official MCP Registry: `io.github.FOBRYN/chainlens-defi-mcp`) with live Polymarket previews, DexScreener liquidity, EVM gas, Solana rug-checks, and x402 API discovery (`https://chainlens-web.dlagdhi.workers.dev/mcp/defi`).
+
 ### Strategy & Execution
 
 - [predtools](https://predtools.com/) - Source-available trading bots for Polymarket and Kalshi with a strategy library, sold as one-time purchases.
