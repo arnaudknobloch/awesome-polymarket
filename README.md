@@ -80,6 +80,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Fera Terra](https://feraterra.app/) - Local C++23 L3 FIFO order-book simulator and `py-clob-client` paper-trading proxy (`pip install feraterra`) that tracks `$0.001`-tick resting queue priority, CTF collateral splits, and cancel-window latency, outputting FIFO vs. naive PnL and post-fill markout curves. Free local hobby tier; paid plans from $49/mo.
 - [VaultBook Lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, zero-npm, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow/dry-run slippage simulator, and local SQLite audit logger with compile-time egress host allowlisting and automated zero-exfiltration audit. Free and open source (MIT/Apache-2.0).
 - [Freight Train](https://github.com/edtool79-collab/freight-train) - Free, open-source local paper terminal for Polymarket BTC 5-minute Up/Down markets, with live order books for both sides, fee-adjusted break-even, simulated fills with delay and backtest/replay. No wallet signing or automated orders.
+- [sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli) - Zero-dependency Node.js CLI (`npx @moni73/sharp-poly-cli`) that scans Polymarket whale prints, multi-wallet convergence clusters, UMA Optimistic Oracle disputes, and CLOB V2 orderbook VWAP/Kelly sizing, and signs CLOB V2 orders locally via EIP-712 (dry-run by default). Free and MIT-licensed; submitted `--execute` orders include an optional 15 bps taker / 5 bps maker builder fee.
 
 ### Official
 
