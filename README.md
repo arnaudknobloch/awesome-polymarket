@@ -157,6 +157,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Press Tab](https://presstab.gg/) - Polymarket and Kalshi prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams, price history and large-trade tracking. Free.
 - [PredictScope](https://predictscope.app/) - Polymarket and Kalshi price board with AI research that weighs the evidence against each market's resolution rules, plus a dashboard of large Polymarket trades and wallet holdings. Free to browse; tracking and alerts need sign-in.
 - [AI Predictor](https://aipredictorai.com/) - Polymarket signals: positions its models suggest entering and markets to watch, with smart-money wallet analysis and a public signal history. Free tier; a Pro subscription unlocks every signal and instant alerts. English, Russian and Spanish.
+- [Event Ledger](https://eventledger.turleydesigns.com/) - Yearly Polymarket and Kalshi profit and loss worked out in the browser, shown as capital gains, Section 1256 and wagering views. Free yearly view, $19 records packet per tax year.
 
 ## Alerts
 
