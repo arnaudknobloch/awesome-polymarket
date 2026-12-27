@@ -50,6 +50,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Whalidate](https://whalidate.com/) - Scores Polymarket wallets on settled trades, worst drawdown and share of profit from one trade, and copies new trades from the wallets you choose when they pass your rules (price band, slippage cap, categories, caps). Paper trading is free; live trading is a monthly or yearly plan with no per-trade fee.
 - [NullClear](https://nullclear.com/) - Audits Polymarket wallets for net copier PnL after category taker fees and simulated 0.5–2¢ fill-delay slippage, ranks wallets by copyability grade (A–F), and runs a non-custodial paper and live CLOB V2 guarded execution terminal with webhook alerts. Free calculator, leaderboard, wallet audits, and paper mode; optional prepaid passes or x402 USDC for high-volume policy API calls.
 - [Nexpoly](https://nexpoly.app/) - Copies a chosen wallet onto your own Polymarket wallet, detecting its trades in the Polygon mempool, with a price cap, take-profit/stop-loss, exit copying and a wallet finder that filters out bots, arbitrage and one-lucky-bet wallets; the key sealing and order code is [open source](https://github.com/Nexpoly/nexpoly). Paid flat subscription with no fee on trades, 5-day paper trial.
+- [PolyQuant](https://polyquant.vip) - Non-custodial Polymarket copy trading, live and open to everyone: pick a wallet from a daily board or paste any address, test a copy in paper mode, then go live with a session key that trades inside your limits and cannot withdraw.
 
 ## Arbitrage & Cross-Platform
 
