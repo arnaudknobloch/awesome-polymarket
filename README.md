@@ -66,6 +66,8 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Prow](https://prowdex.com/predictions) - Non-custodial app that lists Polymarket, predict.fun and Hyperliquid prediction markets in one feed, shows each venue's price for the same event, and places bets from your own account on each venue. 0% Prow fee until Dec 31, 2026, then 1% (none on predict.fun).
 - [Slay Money](https://www.slay.money/) - Trade Polymarket and Hyperliquid HIP-4 markets in one app, routed to the better order book when an event is listed on both. Free, with a 0.15% trading fee, plus a REST API and MCP server.
 
+- [ProbDeck](https://probdeck.com/) - Free real-time odds screen showing Polymarket and Kalshi side by side, with an after-fee +EV and arbitrage scanner, a whale radar for large trades, and free alerts by browser, SMS, email, Telegram or Discord. No sign-up; read-only, it links out to the venues and does not place orders.
+
 ## Trading Bots & Automation
 
 ### Strategy & Execution
