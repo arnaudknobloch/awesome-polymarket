@@ -157,7 +157,6 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Press Tab](https://presstab.gg/) - Polymarket and Kalshi prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams, price history and large-trade tracking. Free.
 - [PredictScope](https://predictscope.app/) - Polymarket and Kalshi price board with AI research that weighs the evidence against each market's resolution rules, plus a dashboard of large Polymarket trades and wallet holdings. Free to browse; tracking and alerts need sign-in.
 - [AI Predictor](https://aipredictorai.com/) - Polymarket signals: positions its models suggest entering and markets to watch, with smart-money wallet analysis and a public signal history. Free tier; a Pro subscription unlocks every signal and instant alerts. English, Russian and Spanish.
-
 - [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - 2026 Polymarket and Hyperliquid tax CSV normalizer covering Polymarket Data API v2 activity, `SPLIT`/`MERGE`/`REDEEM` events, unredeemed $0 expired losing positions, and un-netted dual-column Hyperliquid funding rollups (gross received and gross paid kept separate, plus raw hourly audit CSV). Free preview, Koinly tier savings calculator, and [MIT CLI checker](https://github.com/jimmyhype/polyhype-tax-checker) (offline `--file` CSV audit; read-only Hyperliquid API `--wallet` check); optional one-time unlock ($9 / $15 / $29 via Card/Apple Pay or USDC on Polygon, Arbitrum, or Base) for full Koinly, CoinTracker, and Awaken Tax ZIP exports.
 
 ## Alerts
