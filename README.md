@@ -218,6 +218,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [DataRelay Prediction Markets Scraper](https://apify.com/datarelay/prediction-markets-scraper) - Current Polymarket markets alongside Kalshi and Manifold in one schema: question, outcome probabilities, volume, liquidity and close date, by search or top markets, with scheduled probability alerts; JSON or CSV over a REST API. Paid per result ($1.20 per 1,000 markets on the free plan, which starts with free Apify credit).
 - [Rivo](https://rivo.markets/docs) - Every Polymarket, Kalshi and Hyperliquid trade with each trader's settled record, served by REST API, SSE streams, webhooks and an MCP server, plus copy-trading and rule-based bots that run live through your own account. Paid, from $12 a week.
 - [ROWNDTECH](https://rowndtech.com/) - Minute-by-minute temperature from 81 airport weather stations for trading weather markets, with the day's high and low, over a REST and WebSocket API and a dashboard. Paid, with a 3-day free trial.
+- [GribStream](https://gribstream.com/) - Weather API returning current and archived hourly forecasts in JSON or CSV. Compare temperature predictions across model runs at a market’s reporting station coordinates with a free tier or paid plans.
 
 ## AI Agents & MCP Servers
 
