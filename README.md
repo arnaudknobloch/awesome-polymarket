@@ -132,6 +132,8 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [X-Ray Onchain](https://xrayonchain.com/) - Rebuilds a wallet's Polymarket record and outputs PnL, drawdown, a bot-or-human check and a 0 to 100 estimate of skill versus luck, with the score's backtest published. Free, with a leaderboard ranked by the score and a read-only API and MCP server.
 - [Polyrank](https://polyrank.app/) - Scores every Polymarket wallet on forecasting skill (calibration, edge over the price paid, risk-adjusted return) instead of profit. Free wallet lookup and whale tracker; paid plans from $45/month add the AI Lab (simulated backtests), an API and an MCP server.
 
+- [PolyDNA](https://polydna.io/) - Read-only multi-chain Polymarket wallet family tracker that links alt addresses behind any `0x` wallet via shared signing keys, funding vaults, and unwrapped Relay/pUSD/EIP-7702 routes across Polygon, Base, Arbitrum, BSC, Tron, Solana, Hyperliquid, and Predict.fun. Outputs Target Wallet vs. merged family PnL, cross-wallet opposing YES/NO hedge checks, and relay account rotations. Free interactive sample traces, public `/dna/` summaries, and 3 uncached custom traces/day (linked addresses redacted); Pro $19/30d or $999 lifetime (USDT/USDC) unlocks full identities and transfer ledgers.
+
 ## General Analytics
 
 - [ProbScout](https://probscout.com/) - Compares independent GPT and Claude probability estimates for Polymarket and Kalshi markets, with resolution-rule and news analysis. Free market browsing, paid AI research.
