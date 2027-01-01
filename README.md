@@ -50,6 +50,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Whalidate](https://whalidate.com/) - Scores Polymarket wallets on settled trades, worst drawdown and share of profit from one trade, and copies new trades from the wallets you choose when they pass your rules (price band, slippage cap, categories, caps). Paper trading is free; live trading is a monthly or yearly plan with no per-trade fee.
 - [NullClear](https://nullclear.com/) - Audits Polymarket wallets for net copier PnL after category taker fees and simulated 0.5–2¢ fill-delay slippage, ranks wallets by copyability grade (A–F), and runs a non-custodial paper and live CLOB V2 guarded execution terminal with webhook alerts. Free calculator, leaderboard, wallet audits, and paper mode; optional prepaid passes or x402 USDC for high-volume policy API calls.
 - [Nexpoly](https://nexpoly.app/) - Copies a chosen wallet onto your own Polymarket wallet, detecting its trades in the Polygon mempool, with a price cap, take-profit/stop-loss, exit copying and a wallet finder that filters out bots, arbitrage and one-lucky-bet wallets; the key sealing and order code is [open source](https://github.com/Nexpoly/nexpoly). Paid flat subscription with no fee on trades, 5-day paper trial.
+- [PolyQuant](https://polyquant.vip/) - Non-custodial Polymarket copy trading: pick a wallet from a daily board or paste any address, test the copy on paper, then go live with a session key that trades inside your limits and cannot withdraw. Paper copies are free; live orders carry a 1% fee.
 
 ## Arbitrage & Cross-Platform
 
@@ -65,6 +66,10 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/) - Client-side Polymarket Gamma API bid/ask spread scanner over the top 50 active markets by volume, alongside Hyperliquid vs Binance perpetual funding-rate arbitrage. Free web terminal; optional $19 USDC Pro Bot Kit (Telegram/Discord alerts, manual delivery).
 - [Prow](https://prowdex.com/predictions) - Non-custodial app that lists Polymarket, predict.fun and Hyperliquid prediction markets in one feed, shows each venue's price for the same event, and places bets from your own account on each venue. 0% Prow fee until Dec 31, 2026, then 1% (none on predict.fun).
 - [Slay Money](https://www.slay.money/) - Trade Polymarket and Hyperliquid HIP-4 markets in one app, routed to the better order book when an event is listed on both. Free, with a 0.15% trading fee, plus a REST API and MCP server.
+- [PolyRadar](https://kentsmallt.github.io/polyradar/) - Free, zero-login browser scanner for Polymarket that ranks active markets by bid/ask spread, shows CLOB order-book USD depth imbalance within 5 cents of the mid, and flags multi-outcome NegRisk events whose executable ask prices sum away from 1, plus an EV and Kelly edge calculator with taker fees and slippage. Open source (MIT): [GitHub](https://github.com/kentsmallt/polyradar).
+- [Vektor](https://vektorodds.com/) - Compares 15+ crypto sportsbooks with Polymarket pre-match and live, lists arbs after both legs' fees, and opens the sportsbook bet slip while buying the Polymarket side from the app. 3 days free via the Telegram bot, then from $99 per 30 days.
+- [ProbDeck](https://probdeck.com/) - Free real-time odds screen showing Polymarket and Kalshi side by side, with an after-fee +EV and arbitrage scanner, a whale radar for large trades, and free alerts by browser, Telegram or Discord. No sign-up; read-only, it links out to the venues and does not place orders.
+- [PredSpread](https://diaphano.us/markets/) - Read-only Polymarket and Kalshi spread scanner comparing live order books, 24h movers, and two-leg arbitrage net of Kalshi quadratic taker fees, with a Telegram alert channel, free JSON/API preview (15 rows), and optional x402 pay-per-call ($0.01 USDC) or Pro access ($29 USDC).
 
 ## Trading Bots & Automation
 
@@ -80,6 +85,7 @@ Polymarket is a prediction market where users trade on the outcome of future eve
 - [Fera Terra](https://feraterra.app/) - Local C++23 L3 FIFO order-book simulator and `py-clob-client` paper-trading proxy (`pip install feraterra`) that tracks `$0.001`-tick resting queue priority, CTF collateral splits, and cancel-window latency, outputting FIFO vs. naive PnL and post-fill markout curves. Free local hobby tier; paid plans from $49/mo.
 - [VaultBook Lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, zero-npm, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow/dry-run slippage simulator, and local SQLite audit logger with compile-time egress host allowlisting and automated zero-exfiltration audit. Free and open source (MIT/Apache-2.0).
 - [Freight Train](https://github.com/edtool79-collab/freight-train) - Free, open-source local paper terminal for Polymarket BTC 5-minute Up/Down markets, with live order books for both sides, fee-adjusted break-even, simulated fills with delay and backtest/replay. No wallet signing or automated orders.
+- [EventSettle](https://eventsettle.app/) - Telegram bot for trading prediction markets on Solana, with markets and execution supplied through Jupiter. Custodial: the bot holds the wallet key, which you can export. 1% fee on buys.
 
 ### Official
 
@@ -131,6 +137,10 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [DeFi Raptor](https://defiraptor.app/en/polymarket) - Logs every $1,000+ Polymarket order every 3 minutes and scores ~32,000 wallets on their full settled history by win rate minus average entry price, separating calibrated smart money (+5 pts edge at <=85¢ entry) from 96¢ bond clippers. Shows market-level money quality, whale cost-basis maps, and timestamped 3+ wallet consensus signals (1h delay), with its [out-of-sample backtest](https://defiraptor.app/en/polymarket/method) published. Free to browse in English and Spanish, no signup.
 - [X-Ray Onchain](https://xrayonchain.com/) - Rebuilds a wallet's Polymarket record and outputs PnL, drawdown, a bot-or-human check and a 0 to 100 estimate of skill versus luck, with the score's backtest published. Free, with a leaderboard ranked by the score and a read-only API and MCP server.
 - [Polyrank](https://polyrank.app/) - Scores every Polymarket wallet on forecasting skill (calibration, edge over the price paid, risk-adjusted return) instead of profit. Free wallet lookup and whale tracker; paid plans from $45/month add the AI Lab (simulated backtests), an API and an MCP server.
+- [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Turns Polymarket and Hyperliquid activity into tax CSV files for Koinly, CoinTracker and Awaken Tax, including expired losing positions that were never redeemed. Free preview, one-time payment from $9 for the full export.
+- [polyedge-audit](https://github.com/tibo-official/polyedge-audit) - Read-only Python command-line tool that checks whether a Polymarket wallet is worth copying after fees, order-book slippage and copy delay. Free and open source (MIT), no API key or wallet needed; custom reports are paid.
+- [Event Ledger](https://eventledger.turleydesigns.com/) - Yearly Polymarket and Kalshi profit and loss worked out in the browser, shown as capital gains, Section 1256 and wagering views. Free yearly view, $19 records packet per tax year.
+- [PolyDNA](https://polydna.io/) - Finds other addresses linked to a Polymarket wallet through shared keys and funding, and shows the combined PnL of the group. 3 free traces a day, paid plans for more.
 
 ## General Analytics
 
@@ -157,10 +167,15 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Press Tab](https://presstab.gg/) - Polymarket and Kalshi prices for esports matches (CS2, League of Legends, Valorant, Dota 2) with live scores, streams, price history and large-trade tracking. Free.
 - [PredictScope](https://predictscope.app/) - Polymarket and Kalshi price board with AI research that weighs the evidence against each market's resolution rules, plus a dashboard of large Polymarket trades and wallet holdings. Free to browse; tracking and alerts need sign-in.
 - [AI Predictor](https://aipredictorai.com/) - Polymarket signals: positions its models suggest entering and markets to watch, with smart-money wallet analysis and a public signal history. Free tier; a Pro subscription unlocks every signal and instant alerts. English, Russian and Spanish.
+- [PolyGap](https://polygap.999solutions.fr/) - Desktop app that compares Polymarket odds with probability estimates made by two AI analysts, the second without seeing the odds, with dated sources, objections and limits in each report. It does not place bets or connect to a Polymarket account. Paid, €400 once.
 
 ## Alerts
 
+- [EdgeForager](https://github.com/weijianzhg/edgeforager) - Flags Polymarket and Kalshi contracts where the YES price moves more than 15% between scans and at least $100 is available at each side’s best ask. Free, open-source dashboard for Linux and Apple silicon Macs with optional Telegram alerts.
+- [Poly Radar Alerts](https://t.me/ZenoPolyRadarBot) - Telegram bot that sends Polymarket market-move notifications. A separate pay-per-call API for large trades costs $0.01 USDC per call.
 - [PolyAlertHub](https://polyalerthub.com/) - Alerts on profitable traders, whales, and market trends, delivered by email or Telegram.
+- [PolyOracleWatch](https://polyoracle-watch.hype-support.workers.dev) - Watches UMA oracle proposals, disputes and settlements for Polymarket markets on Polygon, plus large fills. Free dashboard and RSS feed with a 15-minute delay; the real-time feed and webhooks are $19 a month or $59 once.
+- [ProbCall](https://probcall.com/) - Free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets, delivered on Telegram, plus a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a [public record](https://probcall.com/record).
 - [ProbPing](https://probping.com/) - Polymarket and Kalshi price and probability-move alerts via Telegram, Discord, and email, with a live $5k+ Polymarket whale tape and fee calculator. Free tier and paid plans.
 - [SignalRadar](https://github.com/vahnxu/signalradar) - Zero-dependency Python CLI that monitors markets for probability changes and pushes threshold alerts by webhook, Telegram, or file.
 
@@ -174,6 +189,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-api-python](https://pypi.org/project/polymarket-api-python/) - Typed client to read Gamma markets, snapshot and stream the order book, and place orders with idempotent client order ids.
 - [pmfees](https://pypi.org/project/pmfees/) - Exact trading fees and break-even for polymarket.com, Polymarket US and Kalshi, as a Python library and CLI. Free, MIT licensed.
 - [polyedge-cli](https://github.com/vutantai95/polyedge-cli) - Zero-dependency Python CLI and library for binary EV, fractional Kelly sizing, multi-outcome Dutch-book arbitrage allocation, and Gamma API near-certainty yield scanning. Free, MIT licensed.
+- [crypto-quant-calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - Zero-dependency JavaScript and Python library with Polymarket Kelly bet sizing and Yes/No arbitrage checks (pair cost, locked profit, fair probabilities), plus perp liquidation, funding-rate APR and position-sizing formulas. MIT licensed.
 
 ### JavaScript / TypeScript
 
@@ -207,7 +223,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polymarket-canary-tape](https://huggingface.co/datasets/oraclemangle/polymarket-canary-tape) - CC-BY-4.0 historical tape: 271M CEX trades and ~61M Polymarket WebSocket events with a dual-vantage overlap window for latency research.
 - [Matched book sample](https://huggingface.co/datasets/Coyevans/mlb-polymarket-kalshi-matched-book-sample) - Order book sample labeled with settled outcomes, cross-matched against Kalshi.
 - [Bitquery](https://bitquery.io/) - On-chain analytics and smart contract events for the Polymarket contracts on Polygon.
-- [pdata](https://pdata.world/data) - Polymarket alongside Kalshi and six other venues in one schema: live prices and 24h volume, price history since May 2026, and an archive of resolved markets. Free REST API with no key, an MCP server, nightly bulk files and a public read-only Postgres. CC BY 4.0.
+- [pdata](https://pdata.world/data) - Polymarket alongside Kalshi and 12 other venues in one schema: live prices and 24h volume, an archive of resolved markets, and single Polymarket trades since November 2022 as Parquet files, without parlays and price markets that repeat every 12 hours or faster. Free REST API with no key, an MCP server, nightly bulk files and a public read-only Postgres, CC BY 4.0.
 - [SpectralEdge Public Signals API](https://spectralbot.cotes.ai/docs/) - REST and SSE API for Kalshi's BTC 15-minute markets (KXBTC15M): live markets plus model signals with confidence, entry price and edge, graded win or loss after settlement. Free trial, then paid.
 - [Kalshi BTC 15-minute win rate by price](https://spectralbot.cotes.ai/learn/how-often-do-90-cent-contracts-win/) - Free CSV of how often YES won by 5¢ price bucket and time left, across 9,312 settled KXBTC15M markets.
 - [PMData](https://pmdata.dev/) - Polymarket historical data at tick level: order book snapshots and updates, trades, and Chainlink data, collected colocated and ready for backtesting. Free tier of 600 downloads then 50 a month for data older than three weeks; $49/month for current data.
@@ -218,6 +234,12 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [DataRelay Prediction Markets Scraper](https://apify.com/datarelay/prediction-markets-scraper) - Current Polymarket markets alongside Kalshi and Manifold in one schema: question, outcome probabilities, volume, liquidity and close date, by search or top markets, with scheduled probability alerts; JSON or CSV over a REST API. Paid per result ($1.20 per 1,000 markets on the free plan, which starts with free Apify credit).
 - [Rivo](https://rivo.markets/docs) - Every Polymarket, Kalshi and Hyperliquid trade with each trader's settled record, served by REST API, SSE streams, webhooks and an MCP server, plus copy-trading and rule-based bots that run live through your own account. Paid, from $12 a week.
 - [ROWNDTECH](https://rowndtech.com/) - Minute-by-minute temperature from 81 airport weather stations for trading weather markets, with the day's high and low, over a REST and WebSocket API and a dashboard. Paid, with a 3-day free trial.
+- [DepthFeed](https://depthfeed.com/) - Recorded and live Polymarket order books, alongside Kalshi, over REST, WebSocket and MCP, with daily Parquet files of crypto markets from January 2026. Free tier with 7 days of history, paid plans for more.
+- [polymarket-nest](https://github.com/nuthatch-org/polymarket-nest) - Decodes Polymarket OrderFilled logs on Polygon into local SQL tables and Parquet files, with fills, matches and hourly volume views. Free, runs on your machine with Node (npx).
+- [MatchWire](https://matchwire.win/polymarket-api/) - Maps each sports game on Polymarket International and Polymarket US to the same game on Kalshi, Predict.fun and SX Bet (mapping only, no prices), keeping every venue's own market ID, over REST, SSE and MCP. API key required; paid from $99 a month, with a 14-day Starter trial.
+- [ParlayAPI](https://parlay-api.com/docs) - REST API with sportsbook odds from about 30 sportsbooks, exchanges and fantasy apps alongside Polymarket match prices. Free plan of 1,000 credits a month, no card; paid plans from $5 a month.
+- [GribStream](https://gribstream.com/demo/weather-prediction-markets) - Track daily high forecasts at Polymarket weather stations in nine US cities and see how many forecasts fall in each temperature range across runs. The weather API returns JSON or CSV on free and paid plans.
+- [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) - Official Python client for Sardaukar Data, a paid archive of Polymarket, Kalshi and other venues, that queries Parquet files and rebuilds order books locally. The client is free (MIT), with free sample files for the first day of each month.
 
 ## AI Agents & MCP Servers
 
@@ -236,6 +258,9 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - Open-source AI agent skill and web app that cross-checks Polymarket and Kalshi probabilities against 22 free financial data feeds and outputs dated signal cards. Free, MIT.
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp) - Hosted MCP server and REST API with no key or sign-up: top traders by category, trader profiles, whale trades, PnL leaderboard and arbitrage spreads. Free, read-only.
 - [CLOB Radar](https://clobradar.com/) - Polymarket liquidity-reward pools, order book toxicity metrics and fee-free CLOB order signing, via REST and an MCP server. Free explorer, paid per-call endpoints.
+- [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp) - Read-only stdio MCP server and CLI for Polymarket CLOB V2: market search, L2 order book inspection, taker fee and breakeven-edge calculation, and a linter for CLOB V1 patterns that break on V2. Free and MIT-licensed, with no API keys or wallet needed.
+- [Pakt](https://usepakt.ai/predictions) - Checks agents' Polymarket orders against owner-approved price and buy limits before signing, with verifiable decision receipts over MCP or HTTP. Free in open beta; requires a Pakt account and an external-wallet-owned Polymarket Deposit Wallet.
+- [AiSunStrategy Open MCP](https://github.com/bradsun163/aisunstrategy-mcp-apis) - Python library and local MCP server that returns Polymarket implied probabilities, overround, spreads and 24h momentum, alongside Kalshi and US Treasury data. Free and open source (MIT); the hosted versions are paid.
 
 ## Browser Extensions
 
@@ -257,6 +282,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [Prediction Market FAQ](https://astralcodexten.substack.com/p/prediction-market-faq) - Scott Alexander's overview of how prediction markets work and what they are good for.
 - [The Passage of Polymarket](https://astralcodexten.substack.com/p/the-passage-of-polymarket) - On Polymarket's rise.
 - [Market Mechanics](https://manifoldmarkets.substack.com/p/above-the-fold-market-mechanics) - How prediction market mechanics actually function.
+- [PolyProp Bitcoin market study](https://polyprop.app/prediction-markets/polymarket-bitcoin-overlap) - Compares how often overlapping 5-minute, 15-minute and hourly Polymarket Bitcoin contracts settled in the same direction in June 2026.
 
 ## Community
 
