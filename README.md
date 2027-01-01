@@ -261,6 +261,7 @@ Tools that try to separate skill from luck before you follow a wallet.
 - [polyv2-mcp](https://github.com/QuiXilver777/polyv2-mcp) - Read-only stdio MCP server and CLI for Polymarket CLOB V2: market search, L2 order book inspection, taker fee and breakeven-edge calculation, and a linter for CLOB V1 patterns that break on V2. Free and MIT-licensed, with no API keys or wallet needed.
 - [Pakt](https://usepakt.ai/predictions) - Checks agents' Polymarket orders against owner-approved price and buy limits before signing, with verifiable decision receipts over MCP or HTTP. Free in open beta; requires a Pakt account and an external-wallet-owned Polymarket Deposit Wallet.
 - [AiSunStrategy Open MCP](https://github.com/bradsun163/aisunstrategy-mcp-apis) - Python library and local MCP server that returns Polymarket implied probabilities, overround, spreads and 24h momentum, alongside Kalshi and US Treasury data. Free and open source (MIT); the hosted versions are paid.
+- [Sloppy Stakes Edge Library](https://sloppystakes.co/for-agents#quick-start) - Free, read-only MCP server that finds Polymarket guides, calculators, bot code and test results for price alert tools.
 
 ## Browser Extensions
 
